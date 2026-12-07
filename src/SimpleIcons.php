@@ -1708,6 +1708,9 @@ enum SimpleIcons: string
     /** @see https://icones.js.org/collection/simple-icons?icon=simple-icons:brave */
     case Brave = 'simple-icons:brave';
 
+    /** @see https://icones.js.org/collection/simple-icons?icon=simple-icons:braveorigin */
+    case Braveorigin = 'simple-icons:braveorigin';
+
     /** @see https://icones.js.org/collection/simple-icons?icon=simple-icons:breaker */
     case Breaker = 'simple-icons:breaker';
 

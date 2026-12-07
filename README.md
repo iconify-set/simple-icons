@@ -47,12 +47,12 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `simple-icons` |
-| Icons | 3,476 |
+| Icons | 3,477 |
 | Deprecated icons | 273 (hidden by Iconify, still rendered) |
 | Author | [Simple Icons Collaborators](https://github.com/simple-icons/simple-icons) |
 | License | [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md) (`CC0-1.0`) |
 | Category | Logos |
-| Upstream version | 16.39.0 |
+| Upstream version | 16.40.0 |
 | Grid height | 24px |
 | Colors | Monotone (uses `currentColor`) |
 
