@@ -10834,6 +10834,9 @@ enum SimpleIcons: string
     /** @see https://icones.js.org/collection/simple-icons?icon=simple-icons:turbo */
     case Turbo = 'simple-icons:turbo';
 
+    /** @see https://icones.js.org/collection/simple-icons?icon=simple-icons:turbopack */
+    case Turbopack = 'simple-icons:turbopack';
+
     /** @see https://icones.js.org/collection/simple-icons?icon=simple-icons:turborepo */
     case Turborepo = 'simple-icons:turborepo';
 
